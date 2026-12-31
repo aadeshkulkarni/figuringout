@@ -8,6 +8,11 @@
 
 Welcome to **Figuringout.life** – an open-source full-stack application built with Next.js, where users can share their thoughts in one-liners on a variety of topics. This platform encourages engagement through likes, comments, shares, and reposts, creating a vibrant community of thinkers.
 
+### Project Preview
+
+Get a glimpse of Figuringout.life and how users can
+discover, share, and interact with ideas.
+
 ### Features
 
 - Text-Only Posts: Users can create simple text posts to express their thoughts. (No multimedia support at this time.)
